@@ -305,10 +305,6 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
 ## 📚 Documentation
 
 - 📖 [Full Documentation](docs/)
-- 🚀 [Quick Start Guide](QUICK_START.md)
-- 💰 [Monetization Strategy](MONETIZATION.md)
-- 🚢 [Deployment Guide](DEPLOYMENT.md)
-- 🤝 [Contributing Guide](CONTRIBUTING.md)
 
 ---
 
@@ -339,15 +335,11 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for detailed guidelines.
 - 📦 **NPM Package**: [npmjs.com/package/grok-agents-hub](https://www.npmjs.com/package/grok-agents-hub)
 - 💬 **Discord Community**: [Join us](https://discord.gg/grok-agents-hub)
 - 🐦 **Twitter**: [@GrokAgentsHub](https://twitter.com/GrokAgentsHub)
-- 📧 **Email**: support@grok-agents-hub.com
+- 📧 **Email**: gubelidzeirakli@gmail.com
 
 ---
 
 ## 🙏 Acknowledgments
-
-This project is inspired by:
-- [davila7/claude-code-templates](https://github.com/davila7/claude-code-templates) - Claude templates repository
-- [superagent-ai/grok-cli](https://github.com/superagent-ai/grok-cli) - Grok CLI tool
 
 Special thanks to:
 - The Grok community
